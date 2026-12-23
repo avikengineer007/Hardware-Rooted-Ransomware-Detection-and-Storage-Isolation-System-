@@ -1,0 +1,2 @@
+# Hardware-Rooted-Ransomware-Detection-and-Storage-Isolation-System-
+Hardware-rooted ransomware detection &amp; storage isolation appliance on Raspberry Pi 4/CM4. Sits between host PC and SSD as a USB gadget, intercepting block I/O via NBD, maintaining host-invisible CoW snapshots, scoring ransomware signals deterministically, and isolating storage on threat—requiring physical button or local admin restore.
