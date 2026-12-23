@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.img
+*.jsonl
+state.json
+.ransomware_sim_safe_marker
